@@ -1,0 +1,64 @@
+/* payment-success.component.css */
+
+.success-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  font-family: Arial, sans-serif;
+}
+
+.success-card {
+  background: white;
+  padding: 50px 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.checkmark-circle {
+  width: 110px;
+  height: 110px;
+  background: #22c55e;
+  border-radius: 50%;
+  margin: 0 auto 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.checkmark {
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+h1 {
+  color: #111827;
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.home-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background: #16a34a;
+}
