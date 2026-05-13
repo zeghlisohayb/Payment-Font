@@ -1,0 +1,65 @@
+.history-page {
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #003087;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+thead {
+  background: #003087;
+  color: white;
+}
+
+th, td {
+  padding: 16px;
+  text-align: left;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background: #f7f9fc;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #e3f2fd;
+  color: #003087;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.refund-btn {
+  background: #003087;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.refund-btn:hover {
+  opacity: 0.9;
+}
+
+.refund-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

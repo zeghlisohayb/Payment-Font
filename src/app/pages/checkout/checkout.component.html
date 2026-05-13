@@ -1,9 +1,10 @@
-<!-- checkout.component.html -->
 <div class="page-wrapper">
 
   <!-- Navbar -->
   <nav class="navbar">
-    <span class="brand">MyStore</span>
+    <div class="brand">
+      <img src="/assets/logo.png" alt="Qday Logo" class="brand-logo" />
+    </div>
     <button class="btn-logout">Logout</button>
   </nav>
 
@@ -37,37 +38,20 @@
       <h2 class="payment-title">Payment</h2>
       <p class="payment-subtitle">Please do not refresh the browser while the transaction is processing.</p>
 
-      <!-- PayPal Button -->
-      <button
-        class="paypal-btn"
-        (click)="pay()"
-        [disabled]="isProcessing">
-        <span *ngIf="!isProcessing">
-          <img src="assets/paypal-logo-white.svg" alt="PayPal" class="paypal-logo" />
-        </span>
+      <button class="paypal-btn" (click)="pay()" [disabled]="isProcessing">
+        <span *ngIf="!isProcessing">PayPal</span>
         <span *ngIf="isProcessing" class="loading-text">
           <span class="spinner"></span> Processing...
         </span>
       </button>
       <p class="paypal-tagline">The safer, easier way to pay</p>
 
-      <!-- Divider -->
       <div class="divider"><span>Secure Checkout</span></div>
 
-      <!-- Security Badges -->
       <div class="security-badges">
-        <div class="badge">
-          <span class="badge-icon">🔒</span>
-          <span>SSL Encrypted</span>
-        </div>
-        <div class="badge">
-          <span class="badge-icon">✅</span>
-          <span>Buyer Protection</span>
-        </div>
-        <div class="badge">
-          <span class="badge-icon">🔄</span>
-          <span>Easy Refunds</span>
-        </div>
+        <div class="badge"><span class="badge-icon">🔒</span><span>SSL Encrypted</span></div>
+        <div class="badge"><span class="badge-icon">✅</span><span>Buyer Protection</span></div>
+        <div class="badge"><span class="badge-icon">🔄</span><span>Easy Refunds</span></div>
       </div>
 
       <button class="btn-cancel" routerLink="/cancel">Cancel</button>

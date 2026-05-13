@@ -1,0 +1,63 @@
+<div class="history-page">
+
+  <h1>Payment History</h1>
+
+  <p>{{ payments.length }}</p>
+
+  <table>
+
+    <thead>
+
+      <tr>
+        <th>Order</th>
+        <th>Amount</th>
+        <th>Status</th>
+        <th>Provider</th>
+        <th>Date</th>
+        <th>Action</th>
+      </tr>
+
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let payment of payments">
+
+        <td>
+          {{ payment.orderId }}
+        </td>
+
+        <td>
+          {{ payment.amount }}
+        </td>
+
+        <td>
+          {{ getStatus(payment.status) }}
+        </td>
+
+        <td>
+          {{ payment.provider }}
+        </td>
+
+        <td>
+          {{ payment.createdAt }}
+        </td>
+
+        <td>
+
+          <button
+            class="refund-btn"
+            (click)="refund(payment.externalId)"
+          >
+            Refund
+          </button>
+
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>
