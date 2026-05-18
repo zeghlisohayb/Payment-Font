@@ -16,7 +16,7 @@ export class CheckoutComponent {
 
   payment: PaymentRequest = {
     orderId: '11111111-1111-1111-1111-111111111111',
-    amount: 300,
+    amount: 30.00,
     currency: 'USD',
     itemId: 'item999'
   };
